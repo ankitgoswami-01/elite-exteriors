@@ -4,12 +4,12 @@ import Image from "next/image";
 
 export default function BeforeAfterGallery() {
   const data = [
-    { before: "/images/wallpaper hd stock.jpeg", after: "/images/wallpaper hd stock.jpeg" },
-    { before: "/images/closet.avif", after: "/images/closet.avif" },
-    { before: "/images/freepik hd.avif", after: "/images/freepik hd.avif" },
-    { before: "/images/wallpaper hd stock.jpeg", after: "/images/wallpaper hd stock.jpeg" },
+    { before: "/images/closet.avif", after: "/images/wallpaper hd stock.jpeg" },
+    { before: "/images/wallpaper hd stock.jpeg", after: "/images/closet.avif" },
+    { before: "/images/freepik hd.avif", after: "images/wallpaper hd stock.jpeg" },
+    { before: "/images/closet.avif", after: "/images/wallpaper hd stock.jpeg" },
      { before: "/images/closet.avif", after: "/images/closet.avif" },
-       { before: "/images/wallpaper hd stock.jpeg", after: "/images/wallpaper hd stock.jpeg" },
+       { before: "/images/closet.avif", after: "/images/wallpaper hd stock.jpeg" },
   ];
 
   const [current, setCurrent] = useState(0);
