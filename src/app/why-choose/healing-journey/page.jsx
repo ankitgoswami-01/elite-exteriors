@@ -5,7 +5,7 @@ export default function HealingJourneyPage() {
     <div className="min-h-screen bg-gray-50">
 
       {/* Hero Section */}
-      <div className="bg-purple-700 text-white py-20 px-6 text-center">
+      <div className="bg-purple-700 text-white py-20 px-6 text-center demo  ">
         <h1 className="text-3xl md:text-5xl font-bold mb-6">
           Passionate About Your Healing Journey
         </h1>

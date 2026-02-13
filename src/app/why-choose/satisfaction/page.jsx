@@ -5,7 +5,7 @@ export default function SatisfactionPage() {
     <div className="min-h-screen bg-gray-50">
 
       {/* Hero Section */}
-      <div className="bg-emerald-700 text-white py-20 px-6 text-center">
+      <div className="bg-emerald-700 text-white py-20 px-6 text-center demo">
         <h1 className="text-3xl md:text-5xl font-bold mb-6">
           Satisfaction Guaranteed
         </h1>

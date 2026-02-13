@@ -5,7 +5,7 @@ export default function TraumaCarePage() {
     <div className="min-h-screen bg-gray-50">
 
       {/* Hero Section */}
-      <div className="bg-green-700 text-white py-20 px-6 text-center">
+      <div className="bg-green-700 text-white py-20 px-6 text-center demo">
         <h1 className="text-3xl md:text-5xl font-bold mb-6">
           Best in Trauma & Empowerment Care
         </h1>
@@ -20,7 +20,7 @@ export default function TraumaCarePage() {
 
         {/* Left Content */}
         <div>
-          <h2 className="text-2xl md:text-3xl font-semibold mb-6 text-gray-800">
+          <h2 className="text-2xl md:text-3xl font-semibold mb-6 text-gray-800 ">
             Why Choose Our Trauma Care
           </h2>
 
