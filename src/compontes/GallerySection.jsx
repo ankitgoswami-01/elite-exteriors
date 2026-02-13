@@ -3,14 +3,15 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 
 export default function BeforeAfterGallery() {
-  const data = [
-    { before: "/images/closet.avif", after: "/images/wallpaper hd stock.jpeg" },
-    { before: "/images/wallpaper hd stock.jpeg", after: "/images/closet.avif" },
-    { before: "/images/freepik hd.avif", after: "images/wallpaper hd stock.jpeg" },
-    { before: "/images/closet.avif", after: "/images/wallpaper hd stock.jpeg" },
-     { before: "/images/closet.avif", after: "/images/closet.avif" },
-       { before: "/images/closet.avif", after: "/images/wallpaper hd stock.jpeg" },
-  ];
+ const data = [
+  { before: "/images/closet.avif", after: "/images/closet.avif" },
+  { before: "/images/beautiful hd wallpaper.jpg", after: "/images/beautiful hd wallpaper.jpg" },
+  { before: "/images/wallpaper hd stock.jpeg", after: "/images/wallpaper hd stock.jpeg" },
+  { before: "/images/best free hd  stock.jpg", after: "/images/best free hd  stock.jpg" },
+    { before: "/images/beautiful hd wallpaper.jpg", after: "/images/beautiful hd wallpaper.jpg" },
+  { before: "/images/wallpaper hd stock.jpeg", after: "/images/wallpaper hd stock.jpeg" },
+
+];
 
   const [current, setCurrent] = useState(0);
   const [slidesPerView, setSlidesPerView] = useState(3);
